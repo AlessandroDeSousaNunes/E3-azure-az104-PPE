@@ -65,5 +65,12 @@ De Sousa Nunes Alessandro · CFC 3 · semaine PPE du 7 au 11 décembre 2026 · u
 - Découverte : la VM du projet 1 tournait sans arrêt depuis lundi, car son arrêt automatique n'avait jamais été créé (premier déploiement en échec). VM arrêtée, arrêt automatique activé à 19:00, rapport et note HackMD du projet 1 corrigés.
 - Matrice rôles/ressources, rapport et note HackMD du projet 3.
 
+- Projet 4 : deux réseaux `vnet-p4-dev` (Sweden Central) et `vnet-p4-prod` (West Europe), une VM de test sans IP publique dans chacun, appairage global, NSG sur les sous-réseaux.
+- Tests des flux avant et après les NSG : avant, tout passe ; après, seul HTTP 80 de dev vers prod est autorisé (8 flux sur 8 conformes). VM arrêtées après les tests.
+
+**Problèmes et solutions**
+- Quota de 4 vCPU par région atteint (la VM du projet 1 compte même arrêtée) → prod placée en West Europe, seule région proposée par le portail pour la taille B2ts_v2.
+- Pas d'IP publique sur les VM → tests avec « Exécuter la commande ».
+
 **Reste à faire**
-- Projets 4 et 5.
+- Projet 5.
