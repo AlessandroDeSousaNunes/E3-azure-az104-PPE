@@ -11,7 +11,7 @@ Le rendu complet est dans [`04-cloud-computing-azure-az104/rendu-de-sousa-nunes-
 |---|---|---|
 | Lundi | 1 — Machine virtuelle Azure | [RAPPORT.md](04-cloud-computing-azure-az104/rendu-de-sousa-nunes-alessandro/projet-1-vm-azure/RAPPORT.md) |
 | Mardi | 2 — Stockage Azure partagé | [RAPPORT.md](04-cloud-computing-azure-az104/rendu-de-sousa-nunes-alessandro/projet-2-stockage-azure-blob-partage/RAPPORT.md) |
-| Mercredi | 3 — Identités et accès (Entra ID, RBAC) | à venir |
+| Mercredi | 3 — Identités et accès (Entra ID, RBAC) | [RAPPORT.md](04-cloud-computing-azure-az104/rendu-de-sousa-nunes-alessandro/projet-3-identites-rbac-entra-id/RAPPORT.md) |
 | Jeudi | 4 — Réseaux virtuels, appairage et NSG | à venir |
 | Vendredi | 5 — Haute disponibilité, supervision et budget | à venir |
 

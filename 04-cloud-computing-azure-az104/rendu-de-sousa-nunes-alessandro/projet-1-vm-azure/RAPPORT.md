@@ -72,6 +72,11 @@ En **Switzerland North**, aucune taille de VM n'était disponible pour mon abonn
 ![Réseau : NSG, ports et suppression automatique](captures/p1-05-vm-reseau-nsg.png)
 ![Arrêt automatique à 19:00](captures/p1-06-vm-arret-auto.png)
 
+> **Correction du 11 décembre :** ce réglage choisi dans l'assistant **n'a jamais été appliqué**. Le premier déploiement ayant échoué (§3.5), la planification d'arrêt n'a pas été créée. Je m'en suis rendu compte pendant le projet 3 : la VM tournait sans arrêt depuis le 7 décembre. Dans *VM → Opérations → Arrêt automatique*, l'état était « Désactivé ». Je l'ai activé à 19:00, puis j'ai vérifié après actualisation.
+
+![Arrêt automatique trouvé désactivé](captures/p1-19-arret-auto-desactive.png)
+![Arrêt automatique activé à 19:00](captures/p1-20-arret-auto-active-19h.png)
+
 L'onglet *Vérifier et créer* affiche le prix horaire et précise que **les crédits de l'abonnement s'appliquent** (les données personnelles de cette page sont masquées).
 
 ![Validation et prix horaire](captures/p1-07-vm-verifier-prix.png)
@@ -158,7 +163,7 @@ Source : API publique des prix Azure (`prices.azure.com`), consultée le 7 déce
 | **Total estimé** | | **≈ 11,65 CHF/mois** | **≈ 7,06 CHF/mois** |
 
 - Calcul : 0,009 × 730 = 6,57 ; 0,0042 × 730 = 3,07 ; total 6,57 + 3,07 + 2,01 = 11,65 CHF. Les opérations disque (0,0017 CHF par 10 000) sont négligeables ici.
-- **L'arrêt automatique à 19:00** évite de payer la VM la nuit : une VM arrêtée (désallouée) ne paie plus que son disque et son IP.
+- **L'arrêt automatique à 19:00** évite de payer la VM la nuit : une VM arrêtée (désallouée) ne paie plus que son disque et son IP. Comme il n'était pas actif (voir §3.4), la VM a tourné en continu du 7 au 11 décembre, environ 96 h × 0,009 = **0,87 CHF** de calcul, payés par le crédit gratuit.
 - Pour ce projet, tout est **payé par le crédit gratuit** de l'abonnement d'essai : rien n'est facturé tant que l'abonnement n'est pas mis à niveau.
 
 ## 6. Problèmes rencontrés et solutions
@@ -168,6 +173,7 @@ Source : API publique des prix Azure (`prices.azure.com`), consultée le 7 déce
 | Aucune taille de VM disponible en Switzerland North | restrictions de l'abonnement d'essai dans cette région | VM en **Sweden Central** (le groupe de ressources, simple conteneur, est resté en Switzerland North) |
 | Déploiement échoué `AllocationFailed` | plus de capacité B2ats_v2 à ce moment | redimensionnement en **B2ts_v2**, taille proposée par Azure |
 | SSH bloqué après un moment | l'IP publique de mon PC a changé | règle SSH mise à jour avec la nouvelle IP |
+| La VM ne s'arrêtait pas le soir (découvert le 11.12) | l'arrêt automatique coché dans l'assistant n'a pas été créé, car le 1er déploiement a échoué | arrêt automatique activé à 19:00 dans *Opérations → Arrêt automatique* ; leçon : **vérifier chaque réglage après un déploiement en échec** |
 | Chrome n'ouvrait pas le site | Chrome force le HTTPS, la VM ne sert que du HTTP | test fait avec `Invoke-WebRequest` et un autre navigateur (HTTPS : voir améliorations) |
 
 ## 7. Bilan et améliorations

@@ -40,3 +40,30 @@ De Sousa Nunes Alessandro · CFC 3 · semaine PPE du 7 au 11 décembre 2026 · u
 
 **Reste à faire**
 - Supprimer le compte de stockage en fin de semaine (après accord).
+
+## Mercredi 9 décembre — Projet 3 : identités et accès (Entra ID, RBAC)
+
+**Fait**
+- Vérification de mes droits : utilisateur simple dans l'annuaire de l'école (« Créer un utilisateur » grisé), mais Propriétaire de l'abonnement.
+- Groupes de ressources `rg-ppe-p3-dev`, `rg-ppe-p3-prod`, `rg-ppe-p3-identites`.
+- Groupes de sécurité `grp-ppe-p3-developpeurs` et `grp-ppe-p3-auditeurs`.
+- Rôles : Contributeur sur dev et Lecteur sur prod pour les développeurs, Lecteur sur prod pour les auditeurs ; contrôle avec « Vérifier l'accès ».
+- Deux identités managées de test (une par profil), mises dans les groupes et attachées à la VM du projet 1.
+
+**Problèmes et solutions**
+- Impossible de créer des utilisateurs dans l'annuaire de l'école → identités managées comme comptes de test.
+- Mon IP publique (mobile) change sans arrêt → SSH impossible → tests lancés avec « Exécuter la commande » dans le portail.
+- L'onglet du portail s'est figé pendant le premier test → résultat non lisible, test relancé vendredi.
+
+**Reste à faire**
+- Relancer les tests et lire les résultats, rapport et HackMD.
+
+## Vendredi 11 décembre — Fin du projet 3
+
+**Fait**
+- Tests effectifs des permissions depuis la VM : 14 appels à l'API Azure, 14 résultats conformes au modèle (autorisé : 2xx ; refusé : 403 `AuthorizationFailed`).
+- Découverte : la VM du projet 1 tournait sans arrêt depuis lundi, car son arrêt automatique n'avait jamais été créé (premier déploiement en échec). VM arrêtée, arrêt automatique activé à 19:00, rapport et note HackMD du projet 1 corrigés.
+- Matrice rôles/ressources, rapport et note HackMD du projet 3.
+
+**Reste à faire**
+- Projets 4 et 5.
