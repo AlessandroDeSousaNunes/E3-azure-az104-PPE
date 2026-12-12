@@ -11,7 +11,7 @@
 | Mardi | 2 — Stockage Azure partagé (Blob, SAS, versionnage) | `projet-2-stockage-azure-blob-partage` | ✅ terminé |
 | Mercredi | 3 — Identités et accès (Entra ID, RBAC) | `projet-3-identites-rbac-entra-id` | ✅ terminé |
 | Jeudi | 4 — Réseaux virtuels, appairage et NSG | `projet-4-vnet-peering-nsg` | ✅ terminé |
-| Vendredi | 5 — Haute disponibilité, supervision et budget | `projet-5-ha-scale-set-monitor-budget` | à faire |
+| Vendredi | 5 — Haute disponibilité, supervision et budget | `projet-5-ha-scale-set-monitor-budget` | ✅ terminé (tests le 11, tableau de bord et rapport le 12) |
 
 Chaque dossier contient :
 - `RAPPORT.md` : le rapport complet (images locales) ;
@@ -27,3 +27,4 @@ Le journal de bord de la semaine est dans `journal-de-bord.md`.
 - Projet 2 (mardi) : https://hackmd.io/sROAs2RAQ1ed6Zu6dU-D1g
 - Projet 3 (mercredi) : https://hackmd.io/JuqJu5GoSfii_kFQY8A4eg
 - Projet 4 (jeudi) : https://hackmd.io/HHFLVInGQ82Ga6MlBBOZBA
+- Projet 5 (vendredi et samedi) : https://hackmd.io/Xx5XTgHYTTy4KmTgIW-30A

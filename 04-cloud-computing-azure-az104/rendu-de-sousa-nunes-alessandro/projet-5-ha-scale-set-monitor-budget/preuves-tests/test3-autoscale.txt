@@ -1,0 +1,137 @@
+# Test 3 - montée en charge (2 boucles CPU de 720 s lancées à 15:35:10 sur vmss-p5-w0MBU5B)
+# curl http://20.126.49.106/ toutes les 5 s
+15:36:02  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:36:08  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:36:14  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:36:19  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:36:24  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:36:30  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:36:36  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:36:41  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:36:46  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:36:52  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:36:57  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:37:02  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:37:08  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:37:13  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:37:18  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:37:24  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:37:29  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:37:34  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:37:39  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:37:45  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:37:50  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:37:55  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:38:01  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:38:06  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:38:11  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:38:16  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:38:22  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:38:27  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:38:32  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:38:38  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:38:43  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:38:48  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:38:54  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:38:59  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:39:04  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:39:10  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:39:15  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:39:20  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:39:26  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:39:31  (pas de réponse)
+15:39:40  (pas de réponse)
+15:39:45  (pas de réponse)
+15:39:50  (pas de réponse)
+15:39:56  (pas de réponse)
+15:40:01  (pas de réponse)
+15:40:06  (pas de réponse)
+15:40:11  (pas de réponse)
+15:40:16  (pas de réponse)
+15:40:22  (pas de réponse)
+15:40:27  (pas de réponse)
+15:40:32  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:40:37  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:40:43  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:40:48  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:40:54  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:40:59  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:41:04  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:41:10  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:41:15  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:41:20  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:41:26  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:41:31  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:41:36  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:41:41  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:41:47  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:41:52  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:41:57  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:42:03  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:42:08  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:42:13  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:42:19  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:42:24  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:42:29  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:42:34  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:42:40  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:42:45  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:42:51  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:42:56  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:43:02  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:43:07  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:43:12  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:43:18  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:43:23  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:43:28  PPE AZ-104 projet 5 - page servie par vmss-p5-wBCZXFW
+15:43:34  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:43:39  PPE AZ-104 projet 5 - page servie par vmss-p5-wBCZXFW
+15:43:44  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:43:50  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:43:55  PPE AZ-104 projet 5 - page servie par vmss-p5-wBCZXFW
+15:44:00  PPE AZ-104 projet 5 - page servie par vmss-p5-wBCZXFW
+15:44:06  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:44:12  PPE AZ-104 projet 5 - page servie par vmss-p5-wBCZXFW
+15:44:17  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:44:23  PPE AZ-104 projet 5 - page servie par vmss-p5-wBCZXFW
+15:44:28  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:44:33  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:44:39  PPE AZ-104 projet 5 - page servie par vmss-p5-wBCZXFW
+15:44:44  PPE AZ-104 projet 5 - page servie par vmss-p5-wBCZXFW
+15:44:49  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:44:55  PPE AZ-104 projet 5 - page servie par vmss-p5-wBCZXFW
+15:45:00  PPE AZ-104 projet 5 - page servie par vmss-p5-wBCZXFW
+15:45:05  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:45:11  PPE AZ-104 projet 5 - page servie par vmss-p5-wBCZXFW
+15:45:16  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:45:21  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:45:27  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:45:32  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:45:37  PPE AZ-104 projet 5 - page servie par vmss-p5-wBCZXFW
+15:45:42  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:45:48  PPE AZ-104 projet 5 - page servie par vmss-p5-wBCZXFW
+15:45:53  PPE AZ-104 projet 5 - page servie par vmss-p5-wBCZXFW
+15:45:58  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:46:04  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:46:09  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:46:14  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:46:20  PPE AZ-104 projet 5 - page servie par vmss-p5-wBCZXFW
+15:46:25  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:46:30  PPE AZ-104 projet 5 - page servie par vmss-p5-wBCZXFW
+15:46:36  PPE AZ-104 projet 5 - page servie par vmss-p5-wBCZXFW
+15:46:41  PPE AZ-104 projet 5 - page servie par vmss-p5-wBCZXFW
+15:46:46  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:46:52  PPE AZ-104 projet 5 - page servie par vmss-p5-wBCZXFW
+15:46:57  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:47:02  PPE AZ-104 projet 5 - page servie par vmss-p5-wBCZXFW
+15:47:08  PPE AZ-104 projet 5 - page servie par vmss-p5-wBCZXFW
+15:47:13  PPE AZ-104 projet 5 - page servie par vmss-p5-wBCZXFW
+15:47:18  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:47:23  PPE AZ-104 projet 5 - page servie par vmss-p5-wBCZXFW
+15:47:29  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+# Bilan (relevé arrêté à 15:47:29, fin de la charge CPU à 15:47:10) :
+# - 15:36:02 -> 15:39:26 : une seule VM (vmss-p5-w0MBU5B), elle répond malgré la charge ;
+# - 15:39:31 -> 15:40:27 : 11 requêtes sans réponse (délai de 4 s dépassé) : la seule VM est saturée ;
+# - 15:41:55 : l'autoscale lance le scale-out 1 -> 2 (CPU moyen > 70 % sur 5 min) ;
+# - 15:43:28 : première réponse de la nouvelle VM vmss-p5-wBCZXFW, ensuite les réponses alternent entre les 2 VM ;
+# - total : 129 requêtes, 118 réponses (95 par w0MBU5B, 23 par wBCZXFW), 11 sans réponse.

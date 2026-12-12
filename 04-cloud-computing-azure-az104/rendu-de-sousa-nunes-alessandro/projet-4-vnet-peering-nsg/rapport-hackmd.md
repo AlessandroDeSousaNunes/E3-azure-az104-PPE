@@ -156,7 +156,7 @@ Prix officiels (API des prix de détail Azure, en CHF, fichiers dans [`preuves-p
 |---|---|
 | VM B2ts_v2 Linux, Sweden Central | 0,009 CHF/h |
 | VM B2ts_v2 Linux, West Europe | 0,010 CHF/h |
-| Disque SSD Standard E4 (30 Gio), par VM | 2,01 CHF/mois (prix du projet 1) |
+| Disque SSD Standard E4 (32 Gio), par VM | 2,01 CHF/mois (prix du projet 1) |
 | Appairage global : données sortantes / entrantes | 0,0292 CHF par Go dans chaque sens |
 | Réseaux virtuels, sous-réseaux, NSG | gratuit |
 

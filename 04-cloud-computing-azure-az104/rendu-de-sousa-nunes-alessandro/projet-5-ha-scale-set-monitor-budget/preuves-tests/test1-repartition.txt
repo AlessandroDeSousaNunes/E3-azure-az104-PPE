@@ -1,0 +1,13 @@
+# Test 1 - répartition de charge (2 VM en service) - 11.12.2026 15:25
+# for i in 1..10: curl http://20.126.49.106/
+15:25:32  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:25:32  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:25:32  PPE AZ-104 projet 5 - page servie par vmss-p5-wVHJ4W7
+15:25:32  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:25:32  PPE AZ-104 projet 5 - page servie par vmss-p5-wVHJ4W7
+15:25:33  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:25:33  PPE AZ-104 projet 5 - page servie par vmss-p5-wVHJ4W7
+15:25:33  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+15:25:33  PPE AZ-104 projet 5 - page servie par vmss-p5-wVHJ4W7
+15:25:34  PPE AZ-104 projet 5 - page servie par vmss-p5-w0MBU5B
+# Bilan : 10 requêtes, 6 servies par vmss-p5-w0MBU5B et 4 par vmss-p5-wVHJ4W7 : les deux VM répondent.
